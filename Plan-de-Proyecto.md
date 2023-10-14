@@ -5,14 +5,14 @@ Los tres miembros del equipo vamos a cumplir la función de fullstack developer(
 ## 2. Roadmap del proyecto
 Se irá haciendo cuando se creen los milestones y issues correspondientes.
 -Jornada de presentación del proyecto, familiarización con las herramientas y en concreto GitHub.
+
 -Inicio con Java, planteamiento de qué se va a hacer
+
 -Desarrollo de la aplicación con los diferentes pasos correspondientes, testeo y pruebas. (Este campo se irá cambiando en concordancia al desarrollo del proyecto
+
 -Presentación del proyecto final
-pra el 2/11 lanzar v0.1 con un homepage
-para tal dia un registro
-para cual un contrato
-gestion de facturas y reclamaciones
-para el final la 1.0
+
+Para el 2/11 lanzar v0.1 con un homepage, para tal dia un registro, para cual un contrato, gestión de facturas y reclamaciones, y para el final la 1.0.
 
 ## 3. Periodicidad y ubicación de reuniones
 Tendremos reuniones puntuales por WhatsApp y Discord para resolver problemas que vayan surgiendo, y también una reunión semanal presencial en la hora de prácticas de los jueves.
