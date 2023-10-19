@@ -6,7 +6,7 @@ Los tres miembros del equipo vamos a cumplir la función de fullstack developer(
 ### Fase 1: Preparación (Del 13/10/2023 al 26/10/2023)
 #### Objetivos: Configurar el entorno de desarrollo y establecer una base sólida para el proyecto.
 #### Tareas:
-* Configurar IntelliJ con Maven para gestionar las dependencias del proyecto.
+* Configurar Visual Studio Code con Maven para gestionar las dependencias del proyecto.
 * Iniciar el repositorio de GitHub y configurar un flujo de trabajo básico.
 
 ### Fase 2: Desarrollo de Frontend (Del 26/10/2023 al 02/11/2023)
