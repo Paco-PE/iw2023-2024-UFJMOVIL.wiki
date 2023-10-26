@@ -60,3 +60,4 @@ Todos los integrantes del grupo nos comprometemos a poner de nuestra parte y dia
 * Comunicación: Whatsapp y Discord
 * Diseño y modelado: creación de wireframes haremos uso de Balsamiq y para los diagramas UML la herramiento Diagrams.net
 * Desarrollo: Eclipse y vsCode
+* Base de datos: MariaDB
