@@ -37,8 +37,7 @@ Incluye una o varias líneas. Para cada línea en el contrato:
 4. Dirección de correo electrónico
 5. Dirección de residencia/facturación
 6. Número de identificación personal o documento de identidad
-7. Nombre de usuario
-8. Contraseña hash
+7. Contraseña hash
 
 ### Historial de reclamaciones
 
@@ -54,8 +53,7 @@ Incluye una o varias líneas. Para cada línea en el contrato:
 4. Dirección de correo electrónico
 5. Dirección de residencia/facturación
 6. Número de identificación personal o documento de identidad
-7. Nombre de usuario
-8. Contraseña hash
+7. Contraseña hash
 
 ### Reclamaciones
 
