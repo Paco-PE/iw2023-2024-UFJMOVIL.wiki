@@ -23,7 +23,7 @@ Permitir que un usuario nuevo se registre en el sistema proporcionando la inform
 1. Se crea una nueva cuenta de usuario en el sistema.
 2. El usuario recibe un mensaje de confirmación de registro.
  
-## Nombre del Caso de Uso: Registro de Usuario Administrador
+## Nombre del Caso de Uso: Registrar trabajador
 ### Actores:
 1. Administrador del Sistema
 ### Objetivo:
