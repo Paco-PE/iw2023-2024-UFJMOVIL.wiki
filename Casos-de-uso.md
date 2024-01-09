@@ -1,4 +1,4 @@
-## Nombre del Caso de Uso: Registro de Usuario en el Sistema
+## Nombre del Caso de Uso: Registrar Usuario
 ### Actores:
 1. Usuario 
 ### Objetivo:
