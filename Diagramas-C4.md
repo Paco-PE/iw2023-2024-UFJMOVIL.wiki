@@ -12,4 +12,6 @@
 
 ## Diagrama de componentes
 
+![c3](https://github.com/Paco-PE/iw2023-2024-UFJMOVIL/assets/125695440/85cd37dc-33ce-4fe6-80d8-8bc8f9f6736d)
+
 ## Diagrama de clases UML
