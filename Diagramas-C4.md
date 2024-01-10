@@ -1,15 +1,15 @@
-Diagrama paisaje del sistema
+## Diagrama paisaje del sistema
 
 ![c0](https://github.com/Paco-PE/iw2023-2024-UFJMOVIL/assets/125695440/c40a9763-7d72-4890-9884-a3bfc0d4d649)
 
-Diagrama de contexto
+## Diagrama de contexto
 
 ![c1](https://github.com/Paco-PE/iw2023-2024-UFJMOVIL/assets/125695440/43642c4e-6db6-4164-89c8-0572cee39801)
 
-Diagrama de contenedores
+## Diagrama de contenedores
 
 ![c2](https://github.com/Paco-PE/iw2023-2024-UFJMOVIL/assets/125695440/da19a05e-d601-4fa8-9715-b25f1167a365)
 
-Diagrama de componentes
+## Diagrama de componentes
 
-Diagrama de clases UML
+## Diagrama de clases UML
