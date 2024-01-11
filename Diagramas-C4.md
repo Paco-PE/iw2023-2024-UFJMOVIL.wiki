@@ -15,3 +15,6 @@
 ![c3](https://github.com/Paco-PE/iw2023-2024-UFJMOVIL/assets/125695440/85cd37dc-33ce-4fe6-80d8-8bc8f9f6736d)
 
 ## Diagrama de clases UML
+
+![c4](https://github.com/Paco-PE/iw2023-2024-UFJMOVIL/assets/125695440/7808f17b-6fe6-4a50-94e8-00278f301612)
+
